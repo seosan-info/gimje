@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#ddd}iframe{width:384px;height:1600px;border:0;display:block}</style></head>
+<body><iframe src="./index.html" id="f"></iframe>
+<script>
+window.addEventListener('load',()=>{setTimeout(()=>{const d=document.getElementById('f').contentDocument;document.title='W'+d.documentElement.scrollWidth;},2500);});
+</script></body></html>
